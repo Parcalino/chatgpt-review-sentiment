@@ -15,4 +15,4 @@ The project notebook is included in this repository.
 
 ## Hosted app
 
-Deployment link will be added after Streamlit Community Cloud deployment.
+[Open the app](https://parcalino-chatgpt-review-sentiment.streamlit.app/)
